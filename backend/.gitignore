@@ -1,0 +1,12 @@
+# Minimal backend .gitignore
+node_modules/
+.env
+.env.*
+config/uploads/
+!config/uploads/.gitkeep
+logs/
+*.log
+temp/
+*.tmp
+.DS_Store
+package-lock.json

@@ -1,0 +1,12 @@
+# Racine du projet
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+package-lock.json
+yarn.lock
+*.log
+logs/
+temp/
+*.tmp

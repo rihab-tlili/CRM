@@ -1,0 +1,131 @@
+.sidebar-container {
+  width: 70px;
+  height: 100vh;
+  background-color: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 0;
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.sidebar-container:hover {
+  width: 250px;
+}
+
+.profile-section {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+  white-space: nowrap;
+}
+
+.profile-icon {
+  font-size: 2rem;
+  color: rgb(102, 97, 97);
+  min-width: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-info {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.sidebar-container:hover .profile-info {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.profile-name {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.profile-role {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item-link {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+  white-space: nowrap;
+  text-decoration: none;
+  color: inherit;
+}
+
+.menu-item-link:hover {
+  background-color: rgb(29, 145, 169);
+  color: white;
+}
+
+.menu-item-link.active {
+  background-color: rgb(29, 145, 169);
+  color: white;
+}
+
+.menu-item-link svg {
+  min-width: 20px;
+  margin-right: 10px;
+}
+
+.logout {
+  padding: 15px 20px;
+  cursor: pointer;
+  background-color: rgb(250, 248, 248);
+  text-align: center;
+  transition: background 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  white-space: nowrap;
+}
+
+.logout:hover {
+  background-color: rgb(29, 145, 169);
+  color: white;
+}
+
+.logout svg {
+  min-width: 20px;
+  margin-right: 10px;
+}
+
+.menu-title {
+  display: inline-block;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.sidebar-container:hover .menu-title {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.icon-container {
+  width: 20px;
+  display: flex;
+  justify-content: center;
+}
